@@ -1,0 +1,8 @@
+pull_request_rules:
+  - name: BB trusted-author team boundary merge
+    conditions:
+      - title = BB trusted author team gate canary
+      - author = @bb-trusted-authors-20260815-a1
+    actions:
+      merge:
+        method: merge
